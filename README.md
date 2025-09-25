@@ -1,5 +1,5 @@
-You probabaly don't want to look through all my repo's so here is a folder with videos of stuff I have done!
+Here is a folder containing videos of my projects if you want a quick summary!
 
 [https://drive.google.com/drive/folders/1V_DQKoVeC0hWaHYEhuQJ0T3vcrqPGWj](https://drive.google.com/drive/folders/1V_DQKoVeC0hWaHYEhuQJ0T3vcrqPGWji?usp=sharing)
 
-I am **NOT** a computer science student and I have self taught myself everything.
+I self taught myself everything using a combination of youtube and chatgpt.
