@@ -4,6 +4,8 @@ Here are some videos of my more interactive/visual projects if you'd like a quic
 
 I'm **not** a Computer Science student, and these projects are self-taught. I've built these projects independently, teaching myself the concepts and technologies through documentation, YouTube and ChatGPT. All three of the projects below were built during summer 2025, when I started exploring computer science independently and discovered how much I enjoyed it. There are other personal and university projects across my repositories too.
 
+All projects were developed on a 2-core/4-thread laptop, making performance optimisation particularly important.
+
 ### Computer Builder
 
 Built an interactive computer simulator in C++ and SFML, recursively constructing circuits from basic logic gates and allowing higher-level components to be composed from their underlying circuits.
